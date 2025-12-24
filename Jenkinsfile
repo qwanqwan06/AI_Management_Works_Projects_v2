@@ -22,7 +22,7 @@ pipeline {
                         branches: [[name: '*/main']], 
                         userRemoteConfigs: [[
                             // Thay đổi URL git của repo AI
-                            url: 'git@github.com:qwanqwan06/AI_Management_Works_Projects.git', 
+                            url: 'git@github.com:qwanqwan06/AI_Management_Works_Projects_v2.git', 
                             credentialsId: 'github-ssh-key'
                         ]]
                 ])
